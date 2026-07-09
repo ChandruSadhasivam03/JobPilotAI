@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Python",
+    "aliases": ["Python3", "Python Programming"]
+  },
+  {
+    "name": "SQL",
+    "aliases": ["Oracle SQL", "SQL Developer"]
+  },
+  {
+    "name": "Java",
+    "aliases": ["Java Programming"]
+  },
+  {
+    "name": "Selenium",
+    "aliases": ["Selenium WebDriver", "WebDriver"]
+  },
+  {
+    "name": "Playwright",
+    "aliases": ["Playwright Python"]
+  },
+  {
+    "name": "SoapUI",
+    "aliases": ["SOAP UI"]
+  },
+  {
+    "name": "Postman",
+    "aliases": []
+  },
+  {
+    "name": "Oracle",
+    "aliases": ["Oracle Database", "Oracle 11g", "Oracle SQL"]
+  },
+  {
+    "name": "Git",
+    "aliases": ["GitHub"]
+  },
+  {
+    "name": "Docker",
+    "aliases": []
+  },
+  {
+    "name": "Jenkins",
+    "aliases": []
+  },
+  {
+    "name": "RTC",
+    "aliases": ["Rational Team Concert"]
+  },
+  {
+    "name": "RQM",
+    "aliases": ["Rational Quality Manager"]
+  },
+  {
+    "name": "ALM",
+    "aliases": ["Application Lifecycle Management"]
+  },
+  {
+    "name": "Remedy",
+    "aliases": ["BMC Remedy"]
+  },
+  {
+    "name": "Manual Testing",
+    "aliases": ["Manual Test"]
+  },
+  {
+    "name": "Functional Testing",
+    "aliases": []
+  },
+  {
+    "name": "Regression Testing",
+    "aliases": []
+  },
+  {
+    "name": "Integration Testing",
+    "aliases": []
+  },
+  {
+    "name": "Smoke Testing",
+    "aliases": []
+  },
+  {
+    "name": "Sanity Testing",
+    "aliases": []
+  },
+  {
+    "name": "API Testing",
+    "aliases": ["API Test"]
+  },
+  {
+    "name": "End-to-End Testing",
+    "aliases": ["E2E Testing"]
+  },
+  {
+    "name": "STLC",
+    "aliases": ["Software Testing Life Cycle"]
+  },
+  {
+    "name": "SDLC",
+    "aliases": ["Software Development Life Cycle"]
+  },
+  {
+    "name": "Page Object Model",
+    "aliases": ["POM"]
+  },
+  {
+    "name": "Hybrid Framework",
+    "aliases": []
+  },
+  {
+    "name": "Citrix Workspace",
+    "aliases": ["Citrix"]
+  }
+]
